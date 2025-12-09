@@ -1,0 +1,17 @@
+numpy
+pandas
+scikit-learn
+pdfplumber
+python-docx
+spacy
+sentence-transformers
+transformers
+torch
+fastapi
+uvicorn
+streamlit
+joblib
+nltk
+optuna
+matplotlib
+seaborn

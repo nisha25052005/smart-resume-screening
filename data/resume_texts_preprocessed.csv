@@ -1,0 +1,653 @@
+resume_id,text,text_prep
+labels.csv,"resume_id,label
+resume1.pdf,Highly
+resume2.pdf,Highly
+resume3.pdf,Highly
+resume4.pdf,Highly
+resume5.pdf,Highly
+resume6.pdf,Highly
+resume7.pdf,Highly
+resume8.pdf,Highly
+resume9.pdf,Highly
+resume10.pdf,Highly
+resume11.pdf,Highly
+resume12.pdf,Highly
+resume13.pdf,Highly
+resume14.pdf,Highly
+resume15.pdf,Highly
+resume16.pdf,Highly
+resume17.pdf,Highly
+resume18.pdf,Highly
+resume19.pdf,Highly
+resume20.pdf,Highly
+resume21.pdf,Highly
+resume22.pdf,Highly
+resume23.pdf,Highly
+resume24.pdf,Highly
+resume25.pdf,Highly
+resume26.pdf,Highly
+resume27.pdf,Highly
+resume28.pdf,Highly
+resume29.pdf,Highly
+resume30.pdf,Highly
+resume31.pdf,Highly
+resume32.pdf,Highly
+resume33.pdf,Highly
+resume34.pdf,Highly
+resume35.pdf,Highly
+resume36.pdf,Highly
+resume37.pdf,Highly
+resume38.pdf,Highly
+resume39.pdf,Highly
+resume40.pdf,Highly
+resume41.pdf,Highly
+resume42.pdf,Highly
+resume43.pdf,Highly
+resume44.pdf,Highly
+resume45.pdf,Highly
+resume46.pdf,Highly
+resume47.pdf,Highly
+resume48.pdf,Highly
+resume49.pdf,Highly
+resume50.pdf,Highly
+",resume id label highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly highly
+resume1.pdf,"Karthik Das
+Email: karthik.das@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik das email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume10.pdf,"Priya Kumar
+Email: priya.kumar@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya kumar email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume11.pdf,"Nisha Gopal
+Email: nisha.gopal@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",nisha gopal email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume12.pdf,"Ananya Singh
+Email: ananya.singh@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",ananya singh email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume13.pdf,"Priya Singh
+Email: priya.singh@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya singh email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume14.pdf,"Arjun Sharma
+Email: arjun.sharma@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun sharma email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume15.pdf,"Priya Gopal
+Email: priya.gopal@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya gopal email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume16.pdf,"Rohit Nair
+Email: rohit.nair@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rohit nair email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume17.pdf,"Vikram K
+Email: vikram.k@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",vikram k email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume18.pdf,"Nisha Kumar
+Email: nisha.kumar@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",nisha kumar email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume19.pdf,"Arjun Mishra
+Email: arjun.mishra@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun mishra email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume2.pdf,"Ananya Singh
+Email: ananya.singh@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",ananya singh email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume20.pdf,"Rahul Das
+Email: rahul.das@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul das email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume21.pdf,"Rahul Sharma
+Email: rahul.sharma@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul sharma email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume22.pdf,"Karthik Mishra
+Email: karthik.mishra@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik mishra email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume23.pdf,"Arjun Kumar
+Email: arjun.kumar@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun kumar email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume24.pdf,"Nisha Das
+Email: nisha.das@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",nisha das email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume25.pdf,"Arjun Reddy
+Email: arjun.reddy@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun reddy email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume26.pdf,"Rahul Kumar
+Email: rahul.kumar@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul kumar email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume27.pdf,"Sneha Mishra
+Email: sneha.mishra@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",sneha mishra email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume28.pdf,"Priya Nair
+Email: priya.nair@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya nair email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume29.pdf,"Rohit Gopal
+Email: rohit.gopal@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rohit gopal email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume3.pdf,"Karthik Iyer
+Email: karthik.iyer@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik iyer email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume30.pdf,"Sneha Das
+Email: sneha.das@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",sneha das email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume31.pdf,"Karthik Gopal
+Email: karthik.gopal@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik gopal email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume32.pdf,"Aarav Iyer
+Email: aarav.iyer@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",aarav iyer email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume33.pdf,"Karthik Iyer
+Email: karthik.iyer@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik iyer email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume34.pdf,"Sneha Kumar
+Email: sneha.kumar@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",sneha kumar email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume35.pdf,"Sneha Iyer
+Email: sneha.iyer@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",sneha iyer email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume36.pdf,"Rahul Das
+Email: rahul.das@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul das email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume37.pdf,"Vikram Nair
+Email: vikram.nair@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",vikram nair email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume38.pdf,"Priya Gopal
+Email: priya.gopal@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya gopal email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume39.pdf,"Arjun Gopal
+Email: arjun.gopal@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun gopal email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume4.pdf,"Rohit Kumar
+Email: rohit.kumar@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rohit kumar email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume40.pdf,"Arjun Reddy
+Email: arjun.reddy@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun reddy email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume41.pdf,"Arjun Sharma
+Email: arjun.sharma@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun sharma email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume42.pdf,"Vikram Iyer
+Email: vikram.iyer@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",vikram iyer email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume43.pdf,"Ananya Kumar
+Email: ananya.kumar@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",ananya kumar email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume44.pdf,"Arjun Sharma
+Email: arjun.sharma@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun sharma email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume45.pdf,"Vikram Singh
+Email: vikram.singh@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",vikram singh email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume46.pdf,"Priya Nair
+Email: priya.nair@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya nair email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume47.pdf,"Sneha Reddy
+Email: sneha.reddy@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",sneha reddy email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume48.pdf,"Priya Das
+Email: priya.das@example.com
+Role: NLP Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya das email role nlp engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume49.pdf,"Nisha Mishra
+Email: nisha.mishra@example.com
+Role: Data Scientist
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",nisha mishra email role datum scientist skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume5.pdf,"Aarav Nair
+Email: aarav.nair@example.com
+Role: AI Intern
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",aarav nair email role ai intern skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume50.pdf,"Priya Kumar
+Email: priya.kumar@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",priya kumar email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume6.pdf,"Karthik Gopal
+Email: karthik.gopal@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",karthik gopal email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume7.pdf,"Rahul Nair
+Email: rahul.nair@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul nair email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume8.pdf,"Arjun Mishra
+Email: arjun.mishra@example.com
+Role: Software Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",arjun mishra email role software engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
+resume9.pdf,"Rahul Sharma
+Email: rahul.sharma@example.com
+Role: Machine Learning Engineer
+Skills:
+Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, TensorFlow, PyTorch
+Projects:
+- Built ML model for classification.
+- Worked on NLP using transformers.
+- Developed data pipelines.
+Education:
+B.Tech in Computer Science
+",rahul sharma email role machine learn engineer skill python machine learning datum analysis sql panda numpy tensorflow pytorch project build ml model classification work nlp transformer develop datum pipeline education computer science
